@@ -16055,7 +16055,7 @@
 		)
 		(uuid "56517d20-b05e-49ef-95e0-bdc240c4bb47")
 	)
-	(text "self-powered configuration: \nUSB driver is powered from battery; \nUSB-C connectino is data-only"
+	(text "self-powered configuration: \nUSB driver is powered from battery; \nUSB-C connection is data-only"
 		(exclude_from_sim no)
 		(at 370.332 23.876 0)
 		(effects
