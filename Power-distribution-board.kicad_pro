@@ -221,11 +221,13 @@
       ],
       "track_widths": [
         0.0,
+        0.0,
         0.254,
         0.5,
         0.999998,
         2.5,
-        3.0
+        3.0,
+        35.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -946,7 +948,7 @@
         "uuid": "99d8dfce-413e-440e-9a66-3580ccaf9f1d"
       }
     ],
-    "used_designators": "L2,L6,#PWR9,#PWR28,#PWR37,#PWR40-41,#PWR45-46,15\\-5VRM2,C40-47,C74,#FLG3-4,J7,R20,R22,R39,F6",
+    "used_designators": "L2,L6-7,#PWR9,#PWR28,#PWR37,#PWR40-41,#PWR45-46,#PWR66,#PWR77-84,15\\-5VRM2,C40-47,C74-76,R20,R22,R39,R45-57,#FLG3-4,J7,F6,D6-21,U10,Q5-8",
     "variants": []
   },
   "sheets": [
