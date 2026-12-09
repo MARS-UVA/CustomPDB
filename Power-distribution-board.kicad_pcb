@@ -113,7 +113,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_575555ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -51817,7 +51816,7 @@
 			(at -6.400002 -1.247902 90)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "bf421b17-9a8f-4294-9e06-760bf10f8b2c")
+			(uuid "63d648c1-1292-4573-b28f-88453ae8066b")
 			(effects
 				(font
 					(size 1 1)
@@ -51829,7 +51828,7 @@
 			(at -6.400002 -1.247902 90)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "efd92060-03ce-4715-bb3b-247dcc56cbc1")
+			(uuid "4bed0bc6-77bc-4f25-b7c7-4a32ace8aa26")
 			(effects
 				(font
 					(size 1 1)
@@ -51841,7 +51840,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fbdb0ad1-3f78-48c6-910b-1ddf5ab73a37")
+			(uuid "2c5dc397-8cc8-42be-b392-a9171766c6a1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51853,7 +51852,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84f7bab3-3b41-4ebe-a648-2be05e8f25b0")
+			(uuid "d0d1c2ca-a2d9-4bc4-bf40-59e37f96dd99")
 			(effects
 				(font
 					(size 1.27 1.27)
